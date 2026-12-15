@@ -2,6 +2,12 @@
 
 [**Explore the portfolio ↗**](https://milapshah786.github.io/AI-LLM-Security-Testing/) · [Read the 20-page report](Security-Lab.pdf) · [Inspect the Python checks](run.py)
 
+## Security engineering projects
+
+- [PhishLight](https://milapshah786.github.io/AI-LLM-Security-Testing/phishlight.html) · Developer · Claude-assisted development. Can a finance team spot an impersonated supplier without flagging every forwarded invoice?
+- [VulnShield](https://milapshah786.github.io/AI-LLM-Security-Testing/vulnshield.html) · Browser extension · Product case study. Which advisories deserve a place in this week’s patch review?
+- [PwnAgent](https://milapshah786.github.io/AI-LLM-Security-Testing/pwnagent.html) · Third-party project · Reporting and governance review. How can a security lead review an AI-generated report before it reaches a client?
+
 ## Compliance and assurance
 
 As DPO for a SaaS product, I built a SOC 2 program from scratch using Vanta. The organization received its **SOC 2 Type II report with zero exceptions**.
