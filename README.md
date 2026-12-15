@@ -12,8 +12,10 @@
 
 ## [Compliance & GRC](https://milapshah786.github.io/AI-LLM-Security-Testing/compliance.html)
 
-7 projects · Explore my SOC 2 and NIST experience alongside ISO 27001 and supplier review scenarios.
+8 projects · Explore my SOC 2 and NIST experience alongside ISO 27001 and supplier review scenarios.
 
 [Browse the OWASP case index](assessments.md) · [Read the compliance cases](compliance/README.md)
 
 [Cyber Maturity Assessment](https://milapshah786.github.io/AI-LLM-Security-Testing/cyber-maturity.html) · [Report](Cyber-Maturity.pdf) · [Workbook](Cyber-Maturity.xlsx)
+
+[Daily compliance automation](https://milapshah786.github.io/AI-LLM-Security-Testing/trustops.html) — Replay six rule-based workflows with synthetic records. Run `node trustops.test.mjs` to verify the 12 assertions.
