@@ -8,7 +8,7 @@
 
 ## [AI & Automation Tools](https://milapshah786.github.io/AI-LLM-Security-Testing/automation.html)
 
-3 project showcases · Explore PhishLight, VulnShield and Report Assurance, a governance review of PwnAgent.
+[PhishLight](https://milapshah786.github.io/AI-LLM-Security-Testing/phishlight.html) · [VulnShield](https://milapshah786.github.io/AI-LLM-Security-Testing/vulnshield.html) · [PwnAgent reporting review](https://milapshah786.github.io/AI-LLM-Security-Testing/pwnagent.html)
 
 ## [Compliance & GRC](https://milapshah786.github.io/AI-LLM-Security-Testing/compliance.html)
 
