@@ -31,7 +31,7 @@ These fictional client briefs illustrate my approach to application security tes
 
 - [PhishLight](https://milapshah786.github.io/AI-LLM-Security-Testing/phishlight.html) · Developer · Claude-assisted development. Can a finance team spot an impersonated supplier without flagging every forwarded invoice?
 - [VulnShield](https://milapshah786.github.io/AI-LLM-Security-Testing/vulnshield.html) · Browser extension · Product case study. Which advisories deserve a place in this week’s patch review?
-- [PwnAgent](https://milapshah786.github.io/AI-LLM-Security-Testing/pwnagent.html) · Third-party project · Reporting and governance review. How can a security lead review an AI-generated report before it reaches a client?
+- [Report Assurance](https://milapshah786.github.io/AI-LLM-Security-Testing/report-assurance.html) · Milap Shah · AI reporting and governance case study. How can a security lead review an AI-generated report before it reaches a client?
 
 ## Compliance and assurance
 
