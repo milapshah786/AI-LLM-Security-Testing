@@ -35,3 +35,7 @@ These fictional client briefs illustrate my approach to application security tes
 ## More work
 
 [Compliance](https://milapshah786.github.io/Compliance-GRC/) · [Tools](https://milapshah786.github.io/AI-Automation-Tools/) · [VAPT](https://milapshah786.github.io/VAPT-Portfolio/)
+
+## Expanded project library
+
+[View the detailed AI & LLM Security case studies](https://milapshah786.github.io/AI-LLM-Security-Testing/#library). Each entry distinguishes original source evidence from illustrative acceptance criteria, and records control objectives, potential assessment challenges and recommended defensive resolutions. No new client results or independent retest outcomes are claimed.
